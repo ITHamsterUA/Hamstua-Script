@@ -1,4 +1,4 @@
-![Hamstua](logo.png)
+![Hamstua]
 
 # Hamstua Script
 
